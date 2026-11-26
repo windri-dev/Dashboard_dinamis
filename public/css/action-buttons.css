@@ -1,0 +1,373 @@
+/* ============================================
+   ACTION BUTTONS - Unified Styling with Theme Support
+   ============================================ */
+
+/* Action Cell Container */
+.action-cell {
+    min-width: 120px;
+    white-space: nowrap;
+}
+
+/* Action Buttons Group */
+.action-buttons {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Individual Action Button Wrapper */
+.action-card-mini {
+    display: inline-flex;
+    transition: transform 0.2s ease;
+}
+
+.action-card-mini:hover {
+    transform: translateY(-2px);
+}
+
+/* Base Action Button Style */
+.btn-action-card {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-action-card i {
+    font-size: 14px;
+    transition: transform 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-action-card:hover i {
+    transform: scale(1.1);
+}
+
+/* ============================================
+   THEME-AWARE BUTTON COLORS
+   ============================================ */
+
+/* Primary Action (View/Detail) - Uses theme secondary color */
+.btn-action-card.btn-secondary {
+    background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-secondary-dark) 100%);
+    color: #ffffff;
+}
+
+.btn-action-card.btn-secondary:hover {
+    background: linear-gradient(135deg, var(--color-secondary-dark) 0%, var(--color-primary-dark) 100%);
+    box-shadow: 0 4px 12px var(--shadow-colored);
+    transform: translateY(-2px);
+}
+
+/* Edit Action - Uses theme primary color */
+.btn-action-card.btn-primary {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: #ffffff;
+}
+
+.btn-action-card.btn-primary:hover {
+    background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-secondary-dark) 100%);
+    box-shadow: 0 4px 12px var(--shadow-colored);
+    transform: translateY(-2px);
+}
+
+/* Success Action (Activate/Enable) - Uses theme success color */
+.btn-action-card.btn-success,
+.btn-outline-success.btn-action-card {
+    background: linear-gradient(135deg, var(--color-success) 0%, var(--color-success-dark) 100%);
+    color: #ffffff;
+    border: none;
+}
+
+.btn-action-card.btn-success:hover,
+.btn-outline-success.btn-action-card:hover {
+    background: linear-gradient(135deg, var(--color-success-dark) 0%, #0d5028 100%);
+    box-shadow: 0 4px 12px rgba(25, 135, 84, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Warning Action (Pause/Disable) - Uses theme warning color */
+.btn-action-card.btn-warning,
+.btn-outline-warning.btn-action-card {
+    background: linear-gradient(135deg, var(--color-warning) 0%, var(--color-warning-dark) 100%);
+    color: #212529;
+    border: none;
+}
+
+.btn-action-card.btn-warning:hover,
+.btn-outline-warning.btn-action-card:hover {
+    background: linear-gradient(135deg, var(--color-warning-dark) 0%, #a67c00 100%);
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Delete Action - Uses theme danger color */
+.btn-action-card.btn-danger {
+    background: linear-gradient(135deg, var(--color-danger) 0%, var(--color-danger-dark) 100%);
+    color: #ffffff;
+}
+
+.btn-action-card.btn-danger:hover {
+    background: linear-gradient(135deg, var(--color-danger-dark) 0%, #a02a1f 100%);
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Info Action - Uses theme info color */
+.btn-action-card.btn-info {
+    background: linear-gradient(135deg, var(--color-info) 0%, var(--color-info-dark) 100%);
+    color: #ffffff;
+}
+
+.btn-action-card.btn-info:hover {
+    background: linear-gradient(135deg, var(--color-info-dark) 0%, #0e6470 100%);
+    box-shadow: 0 4px 12px rgba(23, 162, 184, 0.3);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   SPECIAL THEME ADJUSTMENTS
+   ============================================ */
+
+/* Dark Theme - Lighter shadows and borders */
+[data-theme="dark"] .btn-action-card {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .btn-action-card:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Sunset Theme - Enhanced glow effect */
+[data-theme="sunset"] .btn-action-card:hover {
+    box-shadow: 0 4px 16px rgba(255, 107, 53, 0.4);
+}
+
+/* Purple Theme - Enhanced purple glow */
+[data-theme="purple"] .btn-action-card:hover {
+    box-shadow: 0 4px 16px rgba(124, 58, 237, 0.4);
+}
+
+/* Forest Theme - Natural green glow */
+[data-theme="forest"] .btn-action-card:hover {
+    box-shadow: 0 4px 16px rgba(63, 107, 35, 0.4);
+}
+
+/* Ocean Theme - Blue glow */
+[data-theme="ocean"] .btn-action-card:hover {
+    box-shadow: 0 4px 16px rgba(22, 83, 126, 0.4);
+}
+
+/* Rose Theme - Pink/Gold glow */
+[data-theme="rose"] .btn-action-card:hover {
+    box-shadow: 0 4px 16px rgba(236, 72, 153, 0.4);
+}
+
+/* ============================================
+   BUTTON STATES
+   ============================================ */
+
+/* Active State */
+.btn-action-card:active {
+    transform: translateY(0) scale(0.95);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Focus State */
+.btn-action-card:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--color-accent);
+}
+
+/* Disabled State */
+.btn-action-card:disabled,
+.btn-action-card.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.btn-action-card:disabled:hover,
+.btn-action-card.disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* ============================================
+   BUTTON GROUP STYLING
+   ============================================ */
+
+.btn-group .btn-action-card {
+    border-radius: 0;
+    margin: 0;
+}
+
+.btn-group .btn-action-card:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.btn-group .btn-action-card:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.btn-group-sm .btn-action-card {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+}
+
+.btn-group-sm .btn-action-card i {
+    font-size: 12px;
+}
+
+/* ============================================
+   TOOLTIP ENHANCEMENT
+   ============================================ */
+
+.btn-action-card[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.9);
+    color: #fff;
+    padding: 0.375rem 0.75rem;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    margin-bottom: 8px;
+    z-index: 1000;
+    pointer-events: none;
+    opacity: 0;
+    animation: tooltipFadeIn 0.2s ease forwards;
+}
+
+.btn-action-card[title]:hover::before {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: rgba(0, 0, 0, 0.9);
+    margin-bottom: 3px;
+    opacity: 0;
+    animation: tooltipFadeIn 0.2s ease forwards;
+}
+
+@keyframes tooltipFadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+
+@media (max-width: 768px) {
+    .action-buttons {
+        flex-wrap: wrap;
+        gap: 0.375rem;
+    }
+
+    .btn-action-card {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+    .btn-action-card i {
+        font-size: 12px;
+    }
+}
+
+/* ============================================
+   LOADING STATE
+   ============================================ */
+
+.btn-action-card.loading {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.btn-action-card.loading i {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ============================================
+   RIPPLE EFFECT ON CLICK
+   ============================================ */
+
+.btn-action-card::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-action-card:active::before {
+    width: 100px;
+    height: 100px;
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    .btn-action-card {
+        border: 2px solid currentColor;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+
+    .btn-action-card,
+    .btn-action-card i,
+    .action-card-mini {
+        transition: none;
+        animation: none;
+    }
+}

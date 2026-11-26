@@ -1,0 +1,48 @@
+# Laravel/PHP
+vendor/
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+.php_cs.cache
+.phpunit.cache
+
+# Node/Vite (Frontend)
+node_modules/
+public/hot
+public/storage
+storage/*.key
+
+# Production build (Vite)
+public/build/
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Testing
+tests/
+coverage/
+
+# Documentation
+docs/
+.docs/
+README.md
+MIGRATION_SUMMARY.txt
+api_response.json
